@@ -1,3 +1,4 @@
+```css
 /* OSNOVNA PODEŠAVANJA */
 
 * {
@@ -7,11 +8,11 @@
 }
 
 :root {
-    --gold: #4169E1;
-    --dark: #111111;
-    --card: #1b1b1b;
-    --text: #f5f5f5;
-    --muted: #bdbdbd;
+    --gold: #171717;
+    --dark: #ffffff;
+    --card: #ffffff;
+    --text: #171717;
+    --muted: #666666;
 }
 
 html {
@@ -23,8 +24,8 @@ html {
 
 body {
     font-family: 'Montserrat', sans-serif;
-    background-color: #111111;
-    color: #f5f5f5;
+    background-color: #ffffff;
+    color: #171717;
     line-height: 1.6;
     max-width: 100%;
     overflow-x: hidden;
@@ -61,7 +62,7 @@ h2 {
 }
 
 p {
-    color: #bdbdbd;
+    color: #666666;
 }
 
 
@@ -74,7 +75,7 @@ p {
     justify-content: center;
     align-items: center;
     background-color: #ffffff;
-    border-bottom: 1px solid #dddddd;
+    border-bottom: 1px solid #e5e5e5;
 }
 
 .logo {
@@ -90,40 +91,37 @@ p {
 }
 
 
-
-
-
 /* DUGMAD */
 
 .btn {
     display: inline-block;
     padding: 13px 24px;
-    background-color: var(--gold);
-    color: #111111;
+    background-color: #171717;
+    color: #ffffff;
     font-weight: bold;
-    border: 1px solid var(--gold);
+    border: 1px solid #171717;
     border-radius: 3px;
     transition: 0.3s;
 }
 
 .btn:hover {
     background-color: transparent;
-    color: var(--gold);
+    color: #171717;
 }
 
 .hero-button {
     font-size: 15px;
     font-weight: 600;
-    background-color: #4169E1;
+    background-color: #171717;
     color: #ffffff;
-    border-color: #4169E1;
+    border-color: #171717;
     border-radius: 6px;
 }
 
 .hero-button:hover {
     background-color: transparent;
-    color: #4169E1;
-    border-color: #4169E1;
+    color: #171717;
+    border-color: #171717;
 }
 
 
@@ -137,7 +135,7 @@ p {
     align-items: center;
     gap: 60px;
     background:
-        radial-gradient(ellipse at 80% 50%, #292319 0%, #111111 65%);
+        radial-gradient(ellipse at 80% 50%, #f1f1f1 0%, #ffffff 65%);
 }
 
 .hero-content {
@@ -168,9 +166,9 @@ p {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: 1px solid #51432a;
-    background: linear-gradient(135deg, #29251e, #151515 65%);
-    color: var(--gold);
+    border: 1px solid #dedede;
+    background: linear-gradient(135deg, #f5f5f5, #e9e9e9 65%);
+    color: #171717;
     font-size: 25px;
     font-weight: bold;
     letter-spacing: 4px;
@@ -203,7 +201,7 @@ p {
 /* CENOVNIK */
 
 .services {
-    background-color: #f3f0e9;
+    background-color: #ffffff;
     color: #171717;
 }
 
@@ -216,7 +214,7 @@ p {
 }
 
 .services .eyebrow {
-    color: #967238;
+    color: #171717;
 }
 
 .services-list {
@@ -228,8 +226,8 @@ p {
 .service {
     padding: 27px 24px;
     background-color: #ffffff;
-    border: 1px solid #e0dbd0;
-    border-bottom: 3px solid var(--gold);
+    border: 1px solid #e5e5e5;
+    border-bottom: 3px solid #171717;
     transition: transform 0.3s;
 }
 
@@ -252,14 +250,14 @@ p {
 .service .price {
     font-size: 23px;
     font-weight: bold;
-    color: #967238;
+    color: #171717;
 }
 
 
 /* NAŠI RADOVI: 3 KARTICE */
 
 .featured-work {
-    background-color: #111111;
+    background-color: #ffffff;
 }
 
 .featured-grid {
@@ -270,8 +268,8 @@ p {
 
 .featured-card {
     display: block;
-    background-color: var(--card);
-    border: 1px solid #303030;
+    background-color: #ffffff;
+    border: 1px solid #e5e5e5;
     padding-bottom: 25px;
     transition: transform 0.3s, border-color 0.3s;
 }
@@ -286,8 +284,8 @@ p {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: linear-gradient(135deg, #302a20, #191919);
-    color: var(--gold);
+    background: linear-gradient(135deg, #f2f2f2, #e7e7e7);
+    color: #171717;
     text-align: center;
     font-size: 18px;
     font-weight: bold;
@@ -330,7 +328,7 @@ p {
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 60px;
-    background-color: #f3f0e9;
+    background-color: #ffffff;
     color: #171717;
 }
 
@@ -349,9 +347,9 @@ p {
     justify-content: center;
     align-items: center;
     padding: 25px;
-    background: linear-gradient(135deg, #302a20, #111111);
-    border: 1px solid #8b7345;
-    color: var(--gold);
+    background: linear-gradient(135deg, #f2f2f2, #e7e7e7);
+    border: 1px solid #dedede;
+    color: #171717;
     text-align: center;
     font-size: 22px;
     font-weight: bold;
@@ -370,7 +368,7 @@ p {
 
 .contact {
     text-align: center;
-    background-color: #111111;
+    background-color: #ffffff;
 }
 
 .contact-buttons {
@@ -386,17 +384,17 @@ p {
     font-size: 14px;
     font-weight: 600;
     background-color: transparent;
-    color: #4169E1;
-    border: 1px solid #4169E1;
+    color: #171717;
+    border: 1px solid #171717;
     border-radius: 6px;
     text-align: center;
     transition: all 0.3s ease;
 }
 
 .contact-button:hover {
-    background-color: #4169E1;
+    background-color: #171717;
     color: #ffffff;
-    border-color: #4169E1;
+    border-color: #171717;
 }
 
 .contact-info {
@@ -430,8 +428,8 @@ p {
 footer {
     padding: 30px 8%;
     text-align: center;
-    background-color: #090909;
-    border-top: 1px solid #292929;
+    background-color: #171717;
+    border-top: 1px solid #333333;
 }
 
 footer .logo {
@@ -442,17 +440,18 @@ footer .logo {
 }
 
 footer .logo span {
-    color: var(--gold);
+    color: #ffffff;
     margin-left: 6px;
 }
 
 footer p {
+    color: #bdbdbd;
     font-size: 13px;
     margin-bottom: 4px;
 }
 
 footer p a:hover {
-    color: var(--gold);
+    color: #ffffff;
 }
 
 
@@ -607,6 +606,7 @@ footer p a:hover {
         opacity: 1;
     }
 }
+
 /* RADNO VREME I BANER */
 
 .open-banner {
@@ -633,20 +633,20 @@ footer p a:hover {
     justify-content: space-between;
     gap: 30px;
     padding: 7px 0;
-    border-bottom: 1px solid #292929;
-    color: var(--muted);
+    border-bottom: 1px solid #e5e5e5;
+    color: #666666;
     font-size: 15px;
 }
 
 .hours li.today {
-    color: #ffffff;
+    color: #171717;
     font-weight: 600;
 }
 
 .danas {
     margin-left: 8px;
     padding: 2px 7px;
-    background-color: var(--gold);
+    background-color: #171717;
     color: #ffffff;
     font-size: 11px;
     font-style: normal;
@@ -654,3 +654,4 @@ footer p a:hover {
     text-transform: uppercase;
     border-radius: 4px;
 }
+```

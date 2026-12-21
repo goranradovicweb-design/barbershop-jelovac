@@ -1,0 +1,656 @@
+/* OSNOVNA PODEŠAVANJA */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #4169E1;
+    --dark: #111111;
+    --card: #1b1b1b;
+    --text: #f5f5f5;
+    --muted: #bdbdbd;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #111111;
+    color: #f5f5f5;
+    line-height: 1.6;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+a:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 3px;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.section {
+    padding: 90px 8%;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 18px;
+}
+
+p {
+    color: #bdbdbd;
+}
+
+
+/* ZAGLAVLJE I NAVIGACIJA */
+
+.header {
+    min-height: 80px;
+    padding: 5px 6%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    border-bottom: 1px solid #dddddd;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+
+
+/* DUGMAD */
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    background-color: var(--gold);
+    color: #111111;
+    font-weight: bold;
+    border: 1px solid var(--gold);
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--gold);
+}
+
+.hero-button {
+    font-size: 15px;
+    font-weight: 600;
+    background-color: #4169E1;
+    color: #ffffff;
+    border-color: #4169E1;
+    border-radius: 6px;
+}
+
+.hero-button:hover {
+    background-color: transparent;
+    color: #4169E1;
+    border-color: #4169E1;
+}
+
+
+/* POČETNA STRANICA */
+
+.hero {
+    min-height: 570px;
+    padding: 80px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    background:
+        radial-gradient(ellipse at 80% 50%, #292319 0%, #111111 65%);
+}
+
+.hero-content {
+    max-width: 580px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 5vw, 66px);
+    margin-bottom: 22px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 17px;
+    margin-bottom: 30px;
+    max-width: 480px;
+}
+
+.hero-image {
+    min-height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #51432a;
+    background: linear-gradient(135deg, #29251e, #151515 65%);
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-align: center;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 360px;
+    object-fit: cover;
+}
+
+
+/* NASLOVI SEKCIJA */
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    margin-bottom: 12px;
+}
+
+
+/* CENOVNIK */
+
+.services {
+    background-color: #f3f0e9;
+    color: #171717;
+}
+
+.services .section-heading h2 {
+    color: #171717;
+}
+
+.services .section-heading > p:not(.eyebrow) {
+    color: #666666;
+}
+
+.services .eyebrow {
+    color: #967238;
+}
+
+.services-list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.service {
+    padding: 27px 24px;
+    background-color: #ffffff;
+    border: 1px solid #e0dbd0;
+    border-bottom: 3px solid var(--gold);
+    transition: transform 0.3s;
+}
+
+.service:hover {
+    transform: translateY(-5px);
+}
+
+.service h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+    color: #171717;
+}
+
+.service p {
+    font-size: 14px;
+    color: #666666;
+    margin-bottom: 18px;
+}
+
+.service .price {
+    font-size: 23px;
+    font-weight: bold;
+    color: #967238;
+}
+
+
+/* NAŠI RADOVI: 3 KARTICE */
+
+.featured-work {
+    background-color: #111111;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.featured-card {
+    display: block;
+    background-color: var(--card);
+    border: 1px solid #303030;
+    padding-bottom: 25px;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.featured-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--gold);
+}
+
+.featured-image {
+    min-height: 260px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #302a20, #191919);
+    color: var(--gold);
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+.featured-image span {
+    padding: 20px;
+}
+
+.featured-image img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+
+.featured-card h3 {
+    font-size: 22px;
+    margin: 23px 22px 10px;
+}
+
+.featured-card p {
+    margin: 0 22px 18px;
+    font-size: 14px;
+}
+
+.featured-link {
+    display: inline-block;
+    margin: 0 22px;
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+
+/* O NAMA */
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    background-color: #f3f0e9;
+    color: #171717;
+}
+
+.about h2 {
+    color: #171717;
+}
+
+.about p:not(.eyebrow) {
+    color: #666666;
+    margin-bottom: 18px;
+}
+
+.about-image {
+    min-height: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #302a20, #111111);
+    border: 1px solid #8b7345;
+    color: var(--gold);
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    object-fit: cover;
+}
+
+
+/* KONTAKT */
+
+.contact {
+    text-align: center;
+    background-color: #111111;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.contact-button {
+    font-size: 14px;
+    font-weight: 600;
+    background-color: transparent;
+    color: #4169E1;
+    border: 1px solid #4169E1;
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.contact-button:hover {
+    background-color: #4169E1;
+    color: #ffffff;
+    border-color: #4169E1;
+}
+
+.contact-info {
+    max-width: 700px;
+    margin: 50px auto 0;
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+}
+
+.contact-info h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.contact-info p {
+    margin-bottom: 4px;
+}
+
+.contact-info a {
+    color: var(--gold);
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+
+/* PODNOŽJE SAJTA */
+
+footer {
+    padding: 30px 8%;
+    text-align: center;
+    background-color: #090909;
+    border-top: 1px solid #292929;
+}
+
+footer .logo {
+    justify-content: center;
+    margin: 0 auto 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+footer .logo span {
+    color: var(--gold);
+    margin-left: 6px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+footer p a:hover {
+    color: var(--gold);
+}
+
+
+/* TABLETI */
+
+@media (max-width: 950px) {
+    .hero {
+        gap: 30px;
+    }
+
+    .services-list,
+    .featured-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about {
+        gap: 30px;
+    }
+}
+
+
+/* TELEFONI */
+
+@media (max-width: 650px) {
+    .section {
+        padding: 65px 6%;
+    }
+
+    .header {
+        padding: 12px 6%;
+    }
+
+    .logo img {
+        width: 80px;
+    }
+
+    .hero {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 65px 6%;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .hero-content,
+    .hero-image {
+        min-width: 0;
+        width: 100%;
+    }
+
+    .hero-content > p:not(.eyebrow) {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-image {
+        min-height: 240px;
+        font-size: 19px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    .services-list,
+    .featured-grid,
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .service {
+        padding: 24px 20px;
+    }
+
+    .featured-image {
+        min-height: 240px;
+    }
+
+    .featured-image img {
+        height: 240px;
+    }
+
+    .about-image {
+        min-height: 240px;
+    }
+
+    .contact-info {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+
+/* ANIMACIJE */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(36px);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+}
+
+/* Pojavljivanje pri učitavanju (početna sekcija) */
+.hero .eyebrow {
+    animation: fadeUp 0.7s ease backwards;
+}
+
+.hero h1 {
+    animation: fadeUp 0.7s ease 0.15s backwards;
+}
+
+.hero-description {
+    animation: fadeUp 0.7s ease 0.3s backwards;
+}
+
+.hero-button {
+    animation: fadeUp 0.7s ease 0.45s backwards;
+}
+
+.hero-image {
+    animation: fadeIn 1s ease 0.3s backwards;
+}
+
+/* Pojavljivanje pri skrolovanju */
+.js .reveal:not(.visible) {
+    opacity: 0;
+}
+
+.reveal.visible {
+    animation: fadeUp 0.9s ease backwards;
+    animation-delay: var(--delay, 0s);
+}
+
+/* Za ljude koji su isključili animacije na uređaju */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .js .reveal:not(.visible) {
+        opacity: 1;
+    }
+}
+/* RADNO VREME I BANER */
+
+.open-banner {
+    padding: 10px 6%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.open-banner.is-open { background-color: #1f8a4c; }
+.open-banner.is-closed { background-color: #b3362b; }
+
+.hours {
+    list-style: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 10px;
+    text-align: left;
+}
+
+.hours li {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 7px 0;
+    border-bottom: 1px solid #292929;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.hours li.today {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.danas {
+    margin-left: 8px;
+    padding: 2px 7px;
+    background-color: var(--gold);
+    color: #ffffff;
+    font-size: 11px;
+    font-style: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 4px;
+}

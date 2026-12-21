@@ -112,16 +112,16 @@ p {
 .hero-button {
     font-size: 15px;
     font-weight: 600;
-    background-color: #2563eb;
+    background-color: #171717;
     color: #ffffff;
-    border-color: #2563eb;
+    border-color: #171717;
     border-radius: 6px;
 }
 
 .hero-button:hover {
-    background-color: #1d4ed8;
-    color: #ffffff;
-    border-color: #1d4ed8;
+    background-color: transparent;
+    color: #171717;
+    border-color: #171717;
 }
 
 
@@ -383,18 +383,18 @@ p {
 .contact-button {
     font-size: 14px;
     font-weight: 600;
-    background-color: #2563eb;
-    color: #ffffff;
-    border: 1px solid #2563eb;
+    background-color: transparent;
+    color: #171717;
+    border: 1px solid #171717;
     border-radius: 6px;
     text-align: center;
     transition: all 0.3s ease;
 }
 
 .contact-button:hover {
-    background-color: #1d4ed8;
+    background-color: #171717;
     color: #ffffff;
-    border-color: #1d4ed8;
+    border-color: #171717;
 }
 
 .contact-info {
@@ -593,17 +593,65 @@ footer p a:hover {
     animation: fadeUp 0.9s ease backwards;
     animation-delay: var(--delay, 0s);
 }
-/* POPRAVKA BANERA RADNOG VREMENA */
 
-.open-banner.is-open {
-    background-color: #1f8a4c !important;
-    color: #ffffff !important;
+/* Za ljude koji su isključili animacije na uređaju */
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .js .reveal:not(.visible) {
+        opacity: 1;
+    }
 }
 
-.open-banner.is-closed {
-    background-color: #b3362b !important;
-    color: #ffffff !important;
+/* RADNO VREME I BANER */
+
+.open-banner {
+    padding: 10px 6%;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.open-banner.is-open { background-color: #1f8a4c; }
+.open-banner.is-closed { background-color: #b3362b; }
+
+.hours {
+    list-style: none;
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 10px;
+    text-align: left;
+}
+
+.hours li {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 7px 0;
+    border-bottom: 1px solid #e5e5e5;
+    color: #666666;
+    font-size: 15px;
+}
+
+.hours li.today {
+    color: #171717;
+    font-weight: 600;
+}
+
+.danas {
+    margin-left: 8px;
+    padding: 2px 7px;
+    background-color: #171717;
+    color: #ffffff;
+    font-size: 11px;
+    font-style: normal;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border-radius: 4px;
 }
 ```
-
-/* Za

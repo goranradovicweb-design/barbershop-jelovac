@@ -23,6 +23,13 @@
         <a href="#pocetna" class="logo">
            <img src="logo.png" alt="Barbershop Jelovac">
         </a>
+
+        <!-- IZBOR JEZIKA -->
+        <div class="lang-switch" role="group" aria-label="Jezik / Language / Limba">
+            <button type="button" data-lang="sr" class="active" aria-pressed="true">SR</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+            <button type="button" data-lang="ro" aria-pressed="false">RO</button>
+        </div>
     </header>
     <div class="open-banner" id="open-banner" hidden></div>
 
@@ -33,16 +40,16 @@
         <section class="hero" id="pocetna">
 
             <div class="hero-content">
-                <p class="eyebrow">BARBERSHOP • VRŠAC</p>
+                <p class="eyebrow" data-i18n="heroEyebrow">BARBERSHOP • VRŠAC</p>
 
-                <h1>Tvoj stil.<br>
+                <h1 data-i18n="heroTitle">Tvoj stil.<br>
                     Tvoj Barber.</h1>
 
-                <p class="hero-description">
+                <p class="hero-description" data-i18n="heroDesc">
                     Precizno šišanje, sređena brada i stil koji govori sam za sebe.
                 </p>
 
-                <a href="#kontakt" class="btn hero-button">Zakaži svoj termin</a>
+                <a href="#kontakt" class="btn hero-button" data-i18n="heroBtn">Zakaži svoj termin</a>
             </div>
 
             <div class="hero-image">
@@ -58,46 +65,46 @@
         <section class="services section" id="usluge">
 
             <div class="section-heading reveal">
-                <p class="eyebrow">IZABERI SVOJ STIL</p>
-                <h2>Usluge i cenovnik</h2>
-                <p>Odaberi uslugu i zakaži svoj termin.</p>
+                <p class="eyebrow" data-i18n="svcEyebrow">IZABERI SVOJ STIL</p>
+                <h2 data-i18n="svcTitle">Usluge i cenovnik</h2>
+                <p data-i18n="svcSub">Odaberi uslugu i zakaži svoj termin.</p>
             </div>
 
             <div class="services-list">
 
                 <div class="service reveal">
                     <h3>Fade</h3>
-                    <p>Precizni prelazi i moderan izgled.</p>
+                    <p data-i18n="s1d">Precizni prelazi i moderan izgled.</p>
                     <span class="price">1.000 RSD</span>
                 </div>
 
                 <div class="service reveal">
-                    <h3>Klasično šišanje</h3>
-                    <p>Uredna frizura za svaki dan.</p>
+                    <h3 data-i18n="s2t">Klasično šišanje</h3>
+                    <p data-i18n="s2d">Uredna frizura za svaki dan.</p>
                     <span class="price">800 RSD</span>
                 </div>
 
                 <div class="service reveal">
-                    <h3>Sređivanje brade</h3>
-                    <p>Oblikovanje i uredan izgled brade.</p>
+                    <h3 data-i18n="s3t">Sređivanje brade</h3>
+                    <p data-i18n="s3d">Oblikovanje i uredan izgled brade.</p>
                     <span class="price">400 RSD</span>
                 </div>
 
                 <div class="service reveal">
-                    <h3>Pranje kose</h3>
-                    <p>Pranje kose nakon šišanja ili po želji.</p>
+                    <h3 data-i18n="s4t">Pranje kose</h3>
+                    <p data-i18n="s4d">Pranje kose nakon šišanja ili po želji.</p>
                     <span class="price">200 RSD</span>
                 </div>
 
                 <div class="service reveal">
-                    <h3>Fade + brada</h3>
-                    <p>Kompletan izgled u jednom terminu.</p>
+                    <h3 data-i18n="s5t">Fade + brada</h3>
+                    <p data-i18n="s5d">Kompletan izgled u jednom terminu.</p>
                     <span class="price">1.200 RSD</span>
                 </div>
 
                 <div class="service reveal">
-                    <h3>Klasično šišanje + brada</h3>
-                    <p>Klasična frizura uz sređivanje brade.</p>
+                    <h3 data-i18n="s6t">Klasično šišanje + brada</h3>
+                    <p data-i18n="s6d">Klasična frizura uz sređivanje brade.</p>
                     <span class="price">1.000 RSD</span>
                 </div>
 
@@ -110,9 +117,9 @@
         <section class="featured-work section" id="izdvojeni-radovi">
 
             <div class="section-heading reveal">
-                <p class="eyebrow">PRONAĐI SVOJ STIL</p>
-                <h2>Naši radovi</h2>
-                <p>Pogledaj neke od stilova koje radimo.</p>
+                <p class="eyebrow" data-i18n="wrkEyebrow">PRONAĐI SVOJ STIL</p>
+                <h2 data-i18n="wrkTitle">Naši radovi</h2>
+                <p data-i18n="wrkSub">Pogledaj neke od stilova koje radimo.</p>
             </div>
 
             <div class="featured-grid">
@@ -120,31 +127,31 @@
                 <a href="https://www.instagram.com/barbershop_jelovac/"
                    target="_blank" rel="noopener noreferrer" class="featured-card reveal">
                     <div class="featured-image">
-                        <img src="fade.jpg" alt="Fade frizura, Barbershop Jelovac Vršac" loading="lazy">
+                        <img src="fade.jpg" alt="Fade frizura, Barbershop Jelovac Vršac" data-i18n-alt="altFade" loading="lazy">
                     </div>
                     <h3>Fade</h3>
-                    <p>Precizni prelazi i moderan stil.</p>
-                    <span class="featured-link">Pogledaj na Instagramu</span>
+                    <p data-i18n="c1d">Precizni prelazi i moderan stil.</p>
+                    <span class="featured-link" data-i18n="wrkLink">Pogledaj na Instagramu</span>
                 </a>
 
                 <a href="https://www.instagram.com/barbershop_jelovac/"
                    target="_blank" rel="noopener noreferrer" class="featured-card reveal">
                     <div class="featured-image">
-                        <img src="klasicno.jpg" alt="Klasično šišanje, Barbershop Jelovac Vršac" loading="lazy">
+                        <img src="klasicno.jpg" alt="Klasično šišanje, Barbershop Jelovac Vršac" data-i18n-alt="altClassic" loading="lazy">
                     </div>
-                    <h3>Klasično šišanje</h3>
-                    <p>Uredna frizura za svaki dan.</p>
-                    <span class="featured-link">Pogledaj na Instagramu</span>
+                    <h3 data-i18n="c2t">Klasično šišanje</h3>
+                    <p data-i18n="c2d">Uredna frizura za svaki dan.</p>
+                    <span class="featured-link" data-i18n="wrkLink">Pogledaj na Instagramu</span>
                 </a>
 
                 <a href="https://www.instagram.com/barbershop_jelovac/"
                    target="_blank" rel="noopener noreferrer" class="featured-card reveal">
                     <div class="featured-image">
-                        <img src="brada.jpg" alt="Sređivanje brade, Barbershop Jelovac Vršac" loading="lazy">
+                        <img src="brada.jpg" alt="Sređivanje brade, Barbershop Jelovac Vršac" data-i18n-alt="altBeard" loading="lazy">
                     </div>
-                    <h3>Brada</h3>
-                    <p>Precizno oblikovanje i uredni detalji.</p>
-                    <span class="featured-link">Pogledaj na Instagramu</span>
+                    <h3 data-i18n="c3t">Brada</h3>
+                    <p data-i18n="c3d">Precizno oblikovanje i uredni detalji.</p>
+                    <span class="featured-link" data-i18n="wrkLink">Pogledaj na Instagramu</span>
                 </a>
 
             </div>
@@ -156,10 +163,10 @@
         <section class="about section" id="o-nama">
 
             <div class="about-content reveal">
-                <p class="eyebrow">UPOZNAJ NAS</p>
-                <h2>Više od običnog šišanja.</h2>
+                <p class="eyebrow" data-i18n="abtEyebrow">UPOZNAJ NAS</p>
+                <h2 data-i18n="abtTitle">Više od običnog šišanja.</h2>
 
-                <p>
+                <p data-i18n="abtText">
                     U Barbershopu Jelovac fokus je na preciznosti,
                     dobrom stilu i pažnji prema svakom detalju.
                     Tvoj sledeći izgled počinje ovde.
@@ -167,8 +174,9 @@
             </div>
 
             <div class="about-image reveal">
-                <!-- <img src="salon.jpg" alt="Enterijer Barbershop Jelovac" loading="lazy"> -->
-                <span>Fotografija enterijera salona</span>
+                <!-- Kad stigne slika, zameni <span> sa:
+                     <img src="salon.jpg" alt="Enterijer Barbershop Jelovac" loading="lazy"> -->
+                <span data-i18n="abtPlaceholder">Fotografija enterijera salona</span>
             </div>
 
         </section>
@@ -178,16 +186,14 @@
         <section class="contact section" id="kontakt">
 
             <div class="section-heading reveal">
-                <p class="eyebrow">VREME JE ZA NOVI STIL</p>
-                <h2>Zakaži svoj termin</h2>
-                <p>Pozovi nas ili nam pošalji poruku na Instagramu.</p>
+                <p class="eyebrow" data-i18n="ctEyebrow">VREME JE ZA NOVI STIL</p>
+                <h2 data-i18n="ctTitle">Zakaži svoj termin</h2>
+                <p data-i18n="ctSub">Pozovi nas ili nam pošalji poruku na Instagramu.</p>
             </div>
 
             <div class="contact-buttons reveal">
 
-                <a href="tel:+38162301113" class="btn contact-button">
-                    Pozovi nas
-                </a>
+                <a href="tel:+38162301113" class="btn contact-button" data-i18n="ctCall">Pozovi nas</a>
 
                 <a href="https://www.instagram.com/barbershop_jelovac/"
                    target="_blank"
@@ -201,26 +207,27 @@
             <div class="contact-info reveal">
 
                 <div>
-                    <h3>Adresa</h3>
-                    <p>Dvorska 66, Vršac</p>
+                    <h3 data-i18n="ctAddrTitle">Adresa</h3>
+                    <p data-i18n="addr">Dvorska 66, Vršac</p>
                     <p>
                         <a href="https://www.google.com/maps/search/?api=1&query=Dvorska+66+Vr%C5%A1ac"
-                           target="_blank" rel="noopener noreferrer">Otvori na mapi</a>
+                           target="_blank" rel="noopener noreferrer" data-i18n="ctMap">Otvori na mapi</a>
                     </p>
                 </div>
-<div>
-    <h3>Radno vreme</h3>
-    <ul class="hours" id="hours">
-        <li data-day="1"><span class="day">Ponedeljak</span><span>Zatvoreno</span></li>
-        <li data-day="2"><span class="day">Utorak</span><span>15:00 – 21:00</span></li>
-        <li data-day="3"><span class="day">Sreda</span><span>15:00 – 21:00</span></li>
-        <li data-day="4"><span class="day">Četvrtak</span><span>15:00 – 21:00</span></li>
-        <li data-day="5"><span class="day">Petak</span><span>15:00 – 21:00</span></li>
-        <li data-day="6"><span class="day">Subota</span><span>11:00 – 20:00</span></li>
-        <li data-day="0"><span class="day">Nedelja</span><span>11:00 – 17:00</span></li>
-    </ul>
-    <p>Uz prethodno zakazivanje</p>
-</div>
+
+                <div>
+                    <h3 data-i18n="ctHoursTitle">Radno vreme</h3>
+                    <ul class="hours" id="hours">
+                        <li data-day="1"><span class="day" data-i18n="d1">Ponedeljak</span><span data-i18n="closed">Zatvoreno</span></li>
+                        <li data-day="2"><span class="day" data-i18n="d2">Utorak</span><span>15:00 – 21:00</span></li>
+                        <li data-day="3"><span class="day" data-i18n="d3">Sreda</span><span>15:00 – 21:00</span></li>
+                        <li data-day="4"><span class="day" data-i18n="d4">Četvrtak</span><span>15:00 – 21:00</span></li>
+                        <li data-day="5"><span class="day" data-i18n="d5">Petak</span><span>15:00 – 21:00</span></li>
+                        <li data-day="6"><span class="day" data-i18n="d6">Subota</span><span>11:00 – 20:00</span></li>
+                        <li data-day="0"><span class="day" data-i18n="d0">Nedelja</span><span>11:00 – 17:00</span></li>
+                    </ul>
+                    <p data-i18n="byAppt">Uz prethodno zakazivanje</p>
+                </div>
 
             </div>
 
@@ -232,12 +239,207 @@
     <!-- PODNOŽJE -->
     <footer class="footer">
         <a href="#pocetna" class="logo">BARBERSHOP <span>JELOVAC</span></a>
-        <p>Dvorska 66, Vršac · <a href="tel:+38162301113">062 301 113</a> ·
+        <p><span data-i18n="addr">Dvorska 66, Vršac</span> · <a href="tel:+38162301113">062 301 113</a> ·
            <a href="https://www.instagram.com/barbershop_jelovac/" target="_blank" rel="noopener noreferrer">Instagram</a></p>
-        <p>© 2026 Barbershop Jelovac · Vršac</p>
+        <p data-i18n="copy">© 2026 Barbershop Jelovac · Vršac</p>
     </footer>
 
     <script>
+        // ================= JEZICI (SR / EN / RO) =================
+        // Srpski je osnovni: njegov tekst ostaje u HTML-u iznad (radi i bez JavaScripta).
+        // Engleski i rumunski prevodi su ovde.
+
+        var T = {
+            en: {
+                title: 'Barbershop Jelovac | Vršac',
+                metaDesc: 'Barbershop Jelovac in Vršac. Fade, classic haircut, beard trim and more. Book your appointment!',
+                heroEyebrow: 'BARBERSHOP • VRŠAC',
+                heroTitle: 'Your style.<br>Your Barber.',
+                heroDesc: 'Precise cuts, a well-groomed beard and a style that speaks for itself.',
+                heroBtn: 'Book your appointment',
+
+                svcEyebrow: 'CHOOSE YOUR STYLE',
+                svcTitle: 'Services and prices',
+                svcSub: 'Choose a service and book your appointment.',
+                s1d: 'Precise transitions and a modern look.',
+                s2t: 'Classic haircut', s2d: 'A neat haircut for every day.',
+                s3t: 'Beard trim', s3d: 'Shaping and a tidy, well-kept beard.',
+                s4t: 'Hair wash', s4d: 'Hair wash after the cut or on request.',
+                s5t: 'Fade + beard', s5d: 'The complete look in one visit.',
+                s6t: 'Classic haircut + beard', s6d: 'A classic haircut with a beard trim.',
+
+                wrkEyebrow: 'FIND YOUR STYLE',
+                wrkTitle: 'Our work',
+                wrkSub: 'Take a look at some of the styles we do.',
+                c1d: 'Precise transitions and a modern style.',
+                c2t: 'Classic haircut', c2d: 'A neat haircut for every day.',
+                c3t: 'Beard', c3d: 'Precise shaping and clean details.',
+                wrkLink: 'See it on Instagram',
+                altFade: 'Fade haircut, Barbershop Jelovac Vršac',
+                altClassic: 'Classic haircut, Barbershop Jelovac Vršac',
+                altBeard: 'Beard trim, Barbershop Jelovac Vršac',
+
+                abtEyebrow: 'MEET US',
+                abtTitle: 'More than just a haircut.',
+                abtText: 'At Barbershop Jelovac the focus is on precision, good style and attention to every detail. Your next look starts here.',
+                abtPlaceholder: 'Photo of the salon interior',
+
+                ctEyebrow: 'TIME FOR A NEW STYLE',
+                ctTitle: 'Book your appointment',
+                ctSub: 'Call us or send us a message on Instagram.',
+                ctCall: 'Call us',
+                ctAddrTitle: 'Address',
+                addr: 'Dvorska 66, Vršac',
+                ctMap: 'Open in Maps',
+                ctHoursTitle: 'Opening hours',
+                d1: 'Monday', d2: 'Tuesday', d3: 'Wednesday', d4: 'Thursday',
+                d5: 'Friday', d6: 'Saturday', d0: 'Sunday',
+                closed: 'Closed',
+                byAppt: 'By appointment only',
+                copy: '© 2026 Barbershop Jelovac · Vršac'
+            },
+
+            ro: {
+                title: 'Barbershop Jelovac | Vârșac',
+                metaDesc: 'Barbershop Jelovac în Vârșac. Fade, tuns clasic, aranjat barba și alte servicii. Fă-ți programarea!',
+                heroEyebrow: 'BARBERSHOP • VÂRȘAC',
+                heroTitle: 'Stilul tău.<br>Frizerul tău.',
+                heroDesc: 'Tunsori precise, barbă îngrijită și un stil care vorbește de la sine.',
+                heroBtn: 'Fă-ți o programare',
+
+                svcEyebrow: 'ALEGE-ȚI STILUL',
+                svcTitle: 'Servicii și prețuri',
+                svcSub: 'Alege serviciul și fă-ți o programare.',
+                s1d: 'Tranziții precise și un look modern.',
+                s2t: 'Tuns clasic', s2d: 'O tunsoare îngrijită pentru fiecare zi.',
+                s3t: 'Aranjat barba', s3d: 'Modelarea și aspectul îngrijit al bărbii.',
+                s4t: 'Spălat păr', s4d: 'Spălat după tuns sau la cerere.',
+                s5t: 'Fade + barbă', s5d: 'Look complet într-o singură programare.',
+                s6t: 'Tuns clasic + barbă', s6d: 'Tunsoare clasică cu aranjarea bărbii.',
+
+                wrkEyebrow: 'GĂSEȘTE-ȚI STILUL',
+                wrkTitle: 'Lucrările noastre',
+                wrkSub: 'Aruncă o privire la câteva dintre stilurile pe care le facem.',
+                c1d: 'Tranziții precise și un stil modern.',
+                c2t: 'Tuns clasic', c2d: 'O tunsoare îngrijită pentru fiecare zi.',
+                c3t: 'Barba', c3d: 'Modelare precisă și detalii curate.',
+                wrkLink: 'Vezi pe Instagram',
+                altFade: 'Tunsoare fade, Barbershop Jelovac Vârșac',
+                altClassic: 'Tuns clasic, Barbershop Jelovac Vârșac',
+                altBeard: 'Aranjat barba, Barbershop Jelovac Vârșac',
+
+                abtEyebrow: 'CUNOAȘTE-NE',
+                abtTitle: 'Mai mult decât o simplă tunsoare.',
+                abtText: 'La Barbershop Jelovac accentul cade pe precizie, stil bun și atenție la fiecare detaliu. Următorul tău look începe aici.',
+                abtPlaceholder: 'Fotografie a interiorului salonului',
+
+                ctEyebrow: 'E TIMPUL PENTRU UN NOU STIL',
+                ctTitle: 'Fă-ți o programare',
+                ctSub: 'Sună-ne sau trimite-ne un mesaj pe Instagram.',
+                ctCall: 'Sună-ne',
+                ctAddrTitle: 'Adresa',
+                addr: 'Dvorska 66, Vârșac',
+                ctMap: 'Deschide pe hartă',
+                ctHoursTitle: 'Program',
+                d1: 'Luni', d2: 'Marți', d3: 'Miercuri', d4: 'Joi',
+                d5: 'Vineri', d6: 'Sâmbătă', d0: 'Duminică',
+                closed: 'Închis',
+                byAppt: 'Doar cu programare',
+                copy: '© 2026 Barbershop Jelovac · Vârșac'
+            }
+        };
+
+        // Tekstovi za baner "otvoreno / zatvoreno" i oznaku "danas"
+        var BN = {
+            sr: {
+                today: 'danas',
+                open: function (t) { return 'Trenutno otvoreno · radimo do ' + t; },
+                closedToday: function (t) { return 'Trenutno zatvoreno · otvaramo danas u ' + t; },
+                closed: 'Trenutno zatvoreno',
+                tomorrow: function (t) { return ' · otvaramo sutra u ' + t; },
+                onDay: function (d, t) { return ' · otvaramo u ' + d + ' u ' + t; },
+                days: ['nedelju', 'ponedeljak', 'utorak', 'sredu', 'četvrtak', 'petak', 'subotu']
+            },
+            en: {
+                today: 'today',
+                open: function (t) { return 'Open now · open until ' + t; },
+                closedToday: function (t) { return 'Closed now · opens today at ' + t; },
+                closed: 'Closed now',
+                tomorrow: function (t) { return ' · opens tomorrow at ' + t; },
+                onDay: function (d, t) { return ' · opens on ' + d + ' at ' + t; },
+                days: ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday']
+            },
+            ro: {
+                today: 'azi',
+                open: function (t) { return 'Deschis acum · deschis până la ' + t; },
+                closedToday: function (t) { return 'Închis acum · deschidem azi la ' + t; },
+                closed: 'Închis acum',
+                tomorrow: function (t) { return ' · deschidem mâine la ' + t; },
+                onDay: function (d, t) { return ' · deschidem ' + d + ' la ' + t; },
+                days: ['duminică', 'luni', 'marți', 'miercuri', 'joi', 'vineri', 'sâmbătă']
+            }
+        };
+
+        var lang = 'sr';
+
+        // Zapamti originalni (srpski) tekst pre bilo kakve izmene
+        var srText = {};
+        var srAlt = {};
+        var srTitle = document.title;
+        var metaTag = document.querySelector('meta[name="description"]');
+        var srMeta = metaTag ? metaTag.getAttribute('content') : '';
+
+        var allI18n = Array.prototype.slice.call(document.querySelectorAll('[data-i18n]'));
+        allI18n.forEach(function (el, i) {
+            srText[el.getAttribute('data-i18n') + '|' + i] = el.innerHTML;
+        });
+        document.querySelectorAll('[data-i18n-alt]').forEach(function (el) {
+            srAlt[el.getAttribute('data-i18n-alt')] = el.getAttribute('alt');
+        });
+
+        function setLanguage(l, save) {
+            if (l !== 'sr' && l !== 'en' && l !== 'ro') l = 'sr';
+            lang = l;
+
+            allI18n.forEach(function (el, i) {
+                var key = el.getAttribute('data-i18n');
+                if (l === 'sr') {
+                    el.innerHTML = srText[key + '|' + i];
+                } else if (T[l][key] !== undefined) {
+                    el.innerHTML = T[l][key];
+                }
+            });
+
+            document.querySelectorAll('[data-i18n-alt]').forEach(function (el) {
+                var key = el.getAttribute('data-i18n-alt');
+                el.setAttribute('alt', l === 'sr' ? srAlt[key] : T[l][key]);
+            });
+
+            document.documentElement.lang = l;
+            document.title = l === 'sr' ? srTitle : T[l].title;
+            if (metaTag) metaTag.setAttribute('content', l === 'sr' ? srMeta : T[l].metaDesc);
+
+            document.querySelectorAll('.lang-switch button').forEach(function (b) {
+                var on = b.getAttribute('data-lang') === l;
+                b.classList.toggle('active', on);
+                b.setAttribute('aria-pressed', on ? 'true' : 'false');
+            });
+
+            if (save) {
+                try { localStorage.setItem('lang', l); } catch (e) {}
+            }
+            updateHours();
+        }
+
+        document.querySelectorAll('.lang-switch button').forEach(function (b) {
+            b.addEventListener('click', function () {
+                setLanguage(b.getAttribute('data-lang'), true);
+            });
+        });
+
+
+        // ================= ANIMACIJE =================
+
         // Kartice se pojavljuju jedna za drugom
         document.querySelectorAll('.services-list .service, .featured-grid .featured-card')
             .forEach(function (el, i) {
@@ -261,83 +463,95 @@
         } else {
             items.forEach(function (el) { el.classList.add('visible'); });
         }
-        // Radno vreme: oznaka "danas" i baner otvoreno/zatvoreno (srpsko vreme)
-var schedule = {
-    0: [11 * 60, 17 * 60],
-    1: null,
-    2: [15 * 60, 21 * 60],
-    3: [15 * 60, 21 * 60],
-    4: [15 * 60, 21 * 60],
-    5: [15 * 60, 21 * 60],
-    6: [11 * 60, 20 * 60]
-};
-var dayAcc = ['nedelju', 'ponedeljak', 'utorak', 'sredu', 'četvrtak', 'petak', 'subotu'];
-var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
 
-function fmt(m) {
-    return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
-}
 
-function belgradeNow() {
-    var parts = new Intl.DateTimeFormat('en-GB', {
-        timeZone: 'Europe/Belgrade',
-        weekday: 'short',
-        hour: '2-digit',
-        minute: '2-digit',
-        hourCycle: 'h23'
-    }).formatToParts(new Date());
-    var p = {};
-    parts.forEach(function (x) { p[x.type] = x.value; });
-    return {
-        day: dayMap[p.weekday],
-        minutes: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10)
-    };
-}
+        // ================= RADNO VREME =================
+        // Oznaka "danas" i baner otvoreno/zatvoreno (srpsko vreme)
 
-function updateHours() {
-    var now = belgradeNow();
-    var today = schedule[now.day];
-    var isOpen = today && now.minutes >= today[0] && now.minutes < today[1];
+        var schedule = {
+            0: [11 * 60, 17 * 60],
+            1: null,
+            2: [15 * 60, 21 * 60],
+            3: [15 * 60, 21 * 60],
+            4: [15 * 60, 21 * 60],
+            5: [15 * 60, 21 * 60],
+            6: [11 * 60, 20 * 60]
+        };
+        var dayMap = { Sun: 0, Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6 };
 
-    // oznaka "danas"
-    document.querySelectorAll('#hours li').forEach(function (li) {
-        var isToday = Number(li.dataset.day) === now.day;
-        li.classList.toggle('today', isToday);
-        var dayEl = li.querySelector('.day');
-        var old = dayEl.querySelector('.danas');
-        if (old) old.remove();
-        if (isToday) {
-            var tag = document.createElement('em');
-            tag.className = 'danas';
-            tag.textContent = 'danas';
-            dayEl.appendChild(tag);
+        function fmt(m) {
+            return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
         }
-    });
 
-    // baner
-    var banner = document.getElementById('open-banner');
-    var text;
-    if (isOpen) {
-        text = 'Trenutno otvoreno · radimo do ' + fmt(today[1]);
-    } else if (today && now.minutes < today[0]) {
-        text = 'Trenutno zatvoreno · otvaramo danas u ' + fmt(today[0]);
-    } else {
-        text = 'Trenutno zatvoreno';
-        for (var i = 1; i <= 7; i++) {
-            var d = (now.day + i) % 7;
-            if (schedule[d]) {
-                text += ' · otvaramo ' + (i === 1 ? 'sutra' : 'u ' + dayAcc[d]) + ' u ' + fmt(schedule[d][0]);
-                break;
+        function belgradeNow() {
+            var parts = new Intl.DateTimeFormat('en-GB', {
+                timeZone: 'Europe/Belgrade',
+                weekday: 'short',
+                hour: '2-digit',
+                minute: '2-digit',
+                hourCycle: 'h23'
+            }).formatToParts(new Date());
+            var p = {};
+            parts.forEach(function (x) { p[x.type] = x.value; });
+            return {
+                day: dayMap[p.weekday],
+                minutes: (parseInt(p.hour, 10) % 24) * 60 + parseInt(p.minute, 10)
+            };
+        }
+
+        function updateHours() {
+            var B = BN[lang];
+            var now = belgradeNow();
+            var today = schedule[now.day];
+            var isOpen = today && now.minutes >= today[0] && now.minutes < today[1];
+
+            // oznaka "danas"
+            document.querySelectorAll('#hours li').forEach(function (li) {
+                var isToday = Number(li.dataset.day) === now.day;
+                li.classList.toggle('today', isToday);
+                var dayEl = li.querySelector('.day');
+                var old = dayEl.querySelector('.danas');
+                if (old) old.remove();
+                if (isToday) {
+                    var tag = document.createElement('em');
+                    tag.className = 'danas';
+                    tag.textContent = B.today;
+                    dayEl.appendChild(tag);
+                }
+            });
+
+            // baner
+            var banner = document.getElementById('open-banner');
+            var text;
+            if (isOpen) {
+                text = B.open(fmt(today[1]));
+            } else if (today && now.minutes < today[0]) {
+                text = B.closedToday(fmt(today[0]));
+            } else {
+                text = B.closed;
+                for (var i = 1; i <= 7; i++) {
+                    var d = (now.day + i) % 7;
+                    if (schedule[d]) {
+                        text += i === 1 ? B.tomorrow(fmt(schedule[d][0])) : B.onDay(B.days[d], fmt(schedule[d][0]));
+                        break;
+                    }
+                }
             }
+            banner.textContent = text;
+            banner.className = 'open-banner ' + (isOpen ? 'is-open' : 'is-closed');
+            banner.hidden = false;
         }
-    }
-    banner.textContent = text;
-    banner.className = 'open-banner ' + (isOpen ? 'is-open' : 'is-closed');
-    banner.hidden = false;
-}
 
-updateHours();
-setInterval(updateHours, 60000);
+        // Početni jezik: ?lang=ro u linku, pa sačuvani izbor, pa srpski
+        var startLang = 'sr';
+        try {
+            var q = new URLSearchParams(window.location.search).get('lang');
+            var saved = localStorage.getItem('lang');
+            startLang = q || saved || 'sr';
+        } catch (e) {}
+
+        setLanguage(startLang, false);
+        setInterval(updateHours, 60000);
     </script>
 
 </body>
